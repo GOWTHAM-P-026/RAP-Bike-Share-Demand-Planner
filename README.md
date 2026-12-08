@@ -214,6 +214,40 @@ It reduced MAE by approximately 30% compared with the Baseline model.
 
 **Note:** All three models are compared using the same 670 valid actual observations.
 
+## 🏆 Final Model Selection and Justification
+
+After evaluating the three forecasting approaches, Gradient Boosting Regressor was selected as the primary model for the Bike-Share Demand Planner.
+
+### Comparison of Models
+
+| Model | MAE | RMSE |
+|---|---:|---:|
+| Baseline | 62.88 | 110.18 |
+| Gradient Boosting | 44.00 | 79.11 |
+| SARIMA | 81.53 | 120.66 |
+
+### Reasons for Selecting Gradient Boosting
+
+**1. Accuracy**
+
+Gradient Boosting achieved the lowest MAE and RMSE among the three models. Its MAE was approximately 30% lower than the Baseline model.
+
+**2. Execution Speed**
+
+Gradient Boosting completed the forecasting process within the project's CPU execution constraints. Its recorded runtime should be considered alongside the runtimes of the other models when evaluating overall efficiency.
+
+**3. Simplicity and Explainability**
+
+Gradient Boosting uses calendar and historical demand features. SHAP explanations help operators understand the factors contributing to individual predictions.
+
+**4. Operational Suitability**
+
+The model supports rolling 24-hour forecasts and uses historical demand and calendar information without depending on observed future weather.
+
+### Final Decision
+
+Gradient Boosting was selected because it provides the best observed forecasting accuracy while supporting practical execution and model explainability.
+
 ## 🔍 Model Explainability Using SHAP
 
 SHAP (SHapley Additive exPlanations) is used to understand how individual input features contribute to Gradient Boosting predictions.
