@@ -243,43 +243,23 @@ Bike-Share-Demand-Planner/
 
 ## ⚙️ Installation and Setup
 
-### Step 1: Clone the Repository
+# Clone the repository
+git clone https://github.com/GOWTHAM-P-026/RAP-Bike-Share-Demand-Planner.git
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+# Open project folder
+cd RAP-Bike-Share-Demand-Planner
 
-### Step 2: Open the Project Folder
-
-```bash
-cd Bike-Share-Demand-Planner
-```
-
-### Step 3: Create a Virtual Environment
-
-```bash
+# Create virtual environment
 python -m venv .venv
-```
 
-### Step 4: Activate the Virtual Environment
-
-For Windows:
-
-```bash
+# Activate virtual environment
 .venv\Scripts\activate
-```
 
-### Step 5: Install Required Libraries
-
-```bash
+# Install dependencies
 pip install -r requirements.txt
-```
 
-### Step 6: Run the Streamlit Dashboard
-
-```bash
+# Run Streamlit application
 streamlit run app.py
-```
 
 The dashboard will open in your web browser.
 
