@@ -1,0 +1,29 @@
+date,predicted_daily_rentals,hours_with_warnings,total_warning_count,reliability_status,weather_limitation
+2012-12-04,5561.726386368827,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-05,5746.695568503085,1,1,Caution - review this day's forecast,Weather is not included; actual demand may differ during unusual weather.
+2012-12-06,5349.733818039372,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-07,5217.824182559503,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-08,4344.523689013178,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-09,5094.283360016468,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-10,5295.919829053205,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-11,5347.165003115761,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-12,5066.188046626147,1,1,Caution - review this day's forecast,Weather is not included; actual demand may differ during unusual weather.
+2012-12-13,5091.959164378387,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-14,5040.2216704803495,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-15,5152.4590173238885,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-16,4383.844038673969,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-17,5080.252431943215,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-18,4660.751895673253,1,1,Caution - review this day's forecast,Weather is not included; actual demand may differ during unusual weather.
+2012-12-19,5131.071366690345,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-20,5097.318514065411,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-21,3839.025781016622,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-22,2623.35518466207,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-23,1671.3604997982077,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-24,3279.4887650859264,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-25,2037.5364038622085,24,24,Caution - review this day's forecast,Weather is not included; actual demand may differ during unusual weather.
+2012-12-26,3405.325174431826,1,1,Caution - review this day's forecast,Weather is not included; actual demand may differ during unusual weather.
+2012-12-27,2883.942060484199,1,1,Caution - review this day's forecast,Weather is not included; actual demand may differ during unusual weather.
+2012-12-28,2342.229795751446,1,1,Caution - review this day's forecast,Weather is not included; actual demand may differ during unusual weather.
+2012-12-29,2749.6820459199375,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-30,1368.7913237458067,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.
+2012-12-31,2102.959503970227,0,0,No input-range warning,Weather is not included; actual demand may differ during unusual weather.

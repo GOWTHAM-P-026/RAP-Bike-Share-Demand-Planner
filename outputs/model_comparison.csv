@@ -1,0 +1,4 @@
+
+Model,MAE,RMSE,Runtime_seconds
+Baseline,62.88,110.18,0.05
+Gradient Boosting,47.35,74.41,1.17
