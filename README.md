@@ -94,6 +94,31 @@ The project follows a step-by-step machine learning workflow:
 
 ## 🤖 Forecasting Models
 
+## 🔄 Rolling Forecast Methodology
+
+The project uses a rolling 24-hour forecasting approach to predict bike rental demand throughout the final 28-day test period.
+
+The forecasting process works as follows:
+
+1. Historical data before the test period is used to train the forecasting models.
+2. The model predicts hourly bike rental demand for the next 24 hours.
+3. After completing the day's forecast, the actual observations for that day are added to the available history.
+4. The updated historical data is used to generate the next 24-hour forecast.
+5. This process continues until all 28 test days have been evaluated.
+
+This approach simulates daily operational forecasting rather than predicting the entire 28-day period at once.
+
+### Preventing Data Leakage
+
+Only information available at the forecast time is used as model input.
+
+- Historical rental counts are used to calculate lag features.
+- Calendar information such as hour, weekday, season and holiday status is used.
+- Actual future rental counts are used only after the corresponding day's forecasts have been generated.
+- Future observed weather values are excluded because they would not necessarily be available when making the forecast.
+
+This helps ensure that the evaluation reflects a realistic forecasting scenario.
+
 Three forecasting approaches are implemented.
 
 ### 1. Baseline Model
@@ -126,6 +151,45 @@ SARIMA (Seasonal Autoregressive Integrated Moving Average) is a time-series fore
 **Purpose:** Compare traditional statistical forecasting with machine learning approaches.
 
 ## 📊 Model Evaluation
+
+## ⚙️ Model Tuning and Experimentation
+
+Model tuning was performed to improve forecasting accuracy while keeping the execution time suitable for CPU-based execution.
+
+### Gradient Boosting Tuning
+
+Multiple Gradient Boosting configurations were evaluated using historical training and validation data.
+
+The following hyperparameters were explored:
+
+| Hyperparameter | Values Tested |
+|---|---|
+| Number of estimators | 50, 100, 150 |
+| Learning rate | 0.05, 0.1, 0.2 |
+| Maximum tree depth | 3, 5, 7 |
+
+The selected configuration from the validation experiments was:
+
+- Number of estimators: 100
+- Learning rate: 0.1
+- Maximum tree depth: 7
+
+The selected configuration was then used for the final test-period forecasting evaluation.
+
+### Feature Engineering Experiments
+
+Historical demand information was incorporated through lag features:
+
+- 24-hour lag: rental demand at the same hour on the previous day.
+- 168-hour lag: rental demand at the same hour on the previous week.
+
+These features help the model learn daily and weekly demand patterns.
+
+### Model Selection
+
+Gradient Boosting was selected as the primary forecasting model because it achieved the lowest MAE and RMSE among the three evaluated approaches.
+
+It also provides feature-based explanations through SHAP and supports efficient forecasting using historical and calendar information.
 
 The models are evaluated using:
 
